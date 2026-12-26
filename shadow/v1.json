@@ -1,0 +1,10 @@
+{
+ "version": "v1",
+ "registered": "2026-12-26",
+ "sha256": {
+  "rule": "2bf7d5e453b86cf79938127487a2b310f05a1c371c08344327908d61ebdfa163",
+  "prompt_pro": "2466d47d16a2e5c6955e7cd80b8861f8d1c660f4695d5b49b2afabaff2ecb723",
+  "prompt_con": "9af1f36d4bb38da9088c9a7e47d013be463d324241e367d5e1d3017817bf19a2",
+  "code": "f8d89d19d64ca584ec40a2ca0ee7405beed86e143df504d5a50119fe4c034301"
+ }
+}
