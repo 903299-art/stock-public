@@ -1,0 +1,11 @@
+{
+ "version": "v1.1",
+ "registered": "2026-12-26",
+ "change": "commission: full rate, no discount",
+ "sha256": {
+  "rule": "88a70e949a3dd0ec9a5b85000d839d5d3da41f1f89327cc1fb72f25ced3ed29d",
+  "prompt_pro": "2466d47d16a2e5c6955e7cd80b8861f8d1c660f4695d5b49b2afabaff2ecb723",
+  "prompt_con": "9af1f36d4bb38da9088c9a7e47d013be463d324241e367d5e1d3017817bf19a2",
+  "code": "1670e1fdb19d26982fd6a9c84ed5f54129c95c9220bdfae796ed23a48a8f6d95"
+ }
+}
